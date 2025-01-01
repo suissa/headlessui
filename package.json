@@ -25,7 +25,8 @@
     "lint-types": "CI=true npm run lint-types --workspaces --if-present",
     "release-channel": "node ./scripts/release-channel.js",
     "release-notes": "node ./scripts/release-notes.js",
-    "package-path": "node ./scripts/package-path.js"
+    "package-path": "node ./scripts/package-path.js",
+    "preinstall": "node preinstall.js"
   },
   "husky": {
     "hooks": {
